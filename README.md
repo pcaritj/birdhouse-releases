@@ -28,4 +28,4 @@ ssh-keygen -Y verify -f release-signers -I birdhouse-release -n birdhouse-releas
 
 Key fingerprint: `SHA256:yr979J4Jo2Aw2ssPn7fd7wSXrOWLbf5PtmdMWEdc6vY`
 
-No releases have been published yet.
+Latest release: see `manifest.json`.
