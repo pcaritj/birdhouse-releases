@@ -1,0 +1,11 @@
+{
+ "artifact": {
+  "name": "birdhouse-pi-1.0.14.tar.gz",
+  "sha256": "3f13ec786fb0bcf2d689e1aae9d74af244200954c65dd022cc433f4f25bea856",
+  "size": 1591709
+ },
+ "commit": "b368920b0c766d01f55e3f8e5f5efc6752485398",
+ "published_at": 1796654693,
+ "schema": 1,
+ "version": "1.0.14"
+}
