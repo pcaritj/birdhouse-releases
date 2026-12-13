@@ -1,11 +1,11 @@
 {
  "artifact": {
-  "name": "birdhouse-pi-1.0.27.tar.gz",
-  "sha256": "fb19d8b217e0a5b75ae0d36d7a4dfc0f8ed913d51dc2b7e6e6f8811217a5123a",
-  "size": 1707910
+  "name": "birdhouse-pi-1.0.28.tar.gz",
+  "sha256": "732bdce1dd026fc11bbf8892e6b7d1145c951329cc6ef514d3794186c12ab1fb",
+  "size": 1710576
  },
- "commit": "f523cfc208b0cf0620edb2f227c8a117bb2a0ee4",
- "published_at": 1797135844,
+ "commit": "a4e65e2aedcff17e8d8a58c19ffa2174d5877a75",
+ "published_at": 1797178217,
  "schema": 1,
- "version": "1.0.27"
+ "version": "1.0.28"
 }
